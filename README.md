@@ -48,5 +48,8 @@ The main objective of this project is to demonstrate how digital logic circuits 
 <img width="5712" height="4284" alt="IMG_4309" src="https://github.com/user-attachments/assets/a5033df6-80c0-4ed1-913f-d60010060d28" />
 
 <img width="5712" height="4284" alt="IMG_4305" src="https://github.com/user-attachments/assets/f7d2737f-6d51-4b26-a6cc-e36fd6ff1f74" />
+<img width="4000" height="3000" alt="20261229_214630 jpg" src="https://github.com/user-attachments/assets/1b6af865-f280-4a43-944f-b4f2cb8847c9" />
+
+/assets/f7d2737f-6d51-4b26-a6cc-e36fd6ff1f74" />
 
 **Developed as an academic project to explore practical applications of digital electronics and logic design.**
