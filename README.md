@@ -43,5 +43,10 @@ The system uses a 74192 Up/Down Decade Counter to increase the count when a vehi
 
 ## 🎯 Objective
 The main objective of this project is to demonstrate how digital logic circuits can be used to develop a simple and efficient automated parking management system.
+<img width="5712" height="4284" alt="IMG_4310" src="https://github.com/user-attachments/assets/8fb979ff-3dfb-47d3-ad2d-df8fa214cc93" />
+
+<img width="5712" height="4284" alt="IMG_4309" src="https://github.com/user-attachments/assets/a5033df6-80c0-4ed1-913f-d60010060d28" />
+
+<img width="5712" height="4284" alt="IMG_4305" src="https://github.com/user-attachments/assets/f7d2737f-6d51-4b26-a6cc-e36fd6ff1f74" />
 
 **Developed as an academic project to explore practical applications of digital electronics and logic design.**
